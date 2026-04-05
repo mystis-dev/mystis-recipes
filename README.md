@@ -24,6 +24,7 @@ Split between savoury/sweet and then by type of food and ingredients!
 - [Bolognese](savoury/Pasta-Bolognese.md) - Classic pasta sauce with minced beef
 - [Chicken Fajitas](savoury/Fajitas-Chicken.md) - Pan-fried chicken fajitas with peppers & onions
 - [Gochujang Pork Belly](savoury/Gochujang-Pork-Belly.md) - Air-fried pork belly with spicy gochujang glaze
+- [Honey Garlic Chicken](savoury/Honey-Garlic-Chicken.md) - Crispy corn-starch-coated chicken in a sweet garlic soy glaze
 - [Pasta Carbonara](savoury/Pasta-Carbonara.md) - Creamy egg and bacon pasta
 - [Pork-Belly Fajitas](savoury/Fajitas-Pork-Belly.md) - Rich pork-belly fajitas with crisp edges
 - [Sausage Fajitas](savoury/Fajitas-Sausage.md) - Spicy sausage fajitas with peppers, onions and corn
