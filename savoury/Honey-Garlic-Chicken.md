@@ -33,6 +33,9 @@ time: "30m"
 
 - Neutral oil for shallow frying (~½ inch depth in the pan)
 - 1 tbsp butter (for the pan when finishing the sauce)
+- 2 bell peppers
+- 1 packet baby corn
+- 1–4 shallots (depending on size)
 - Salt and pepper to taste
 
 ## Method
@@ -51,12 +54,15 @@ time: "30m"
 3. **Fry:**
    - **Heat** about ½ inch of oil in a pan over medium–medium-high heat.
    - **Fry** the chicken in batches until golden and cooked through.
-   - **Drain** on a wire rack.
+   - **Drain** the chicken on a wire rack as each batch finishes.
 
-4. **Finish and serve:**
-   - **Reduce** the heat; add butter to the same pan.
-   - **Pour** in the reserved sauce and **scrape** up any fond from the bottom.
-   - **Return** the chicken to the pan, toss to coat in the glaze, and serve.
+4. **Vegetables (prep while the chicken fries or just before finishing):**
+   - **Cut** the veg for stir-frying: 2 bell peppers, the baby corn from the packet, and 1–4 shallots (based on how large they are).
+
+5. **Finish and serve:**
+   - **Pour off** most of the frying oil, leaving just a thin layer in the pan.
+   - **Add** the veg and **stir-fry** for 2–3 minutes until just softened but still with a bit of bite — baby corn and peppers especially benefit from not being overcooked.
+   - **Add** the butter, **pour** in the reserved sauce, **scrape** up the fond, **return** the chicken to the pan, and **toss** everything together. Serve.
 
 ## Tips
 
