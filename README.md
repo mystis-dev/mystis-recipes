@@ -15,6 +15,7 @@ Split between savoury/sweet and then by type of food and ingredients!
 - [Chicken Fajitas](savoury/Fajitas-Chicken.md) - Pan-fried chicken fajitas with peppers & onions
 - [Pork-Belly Fajitas](savoury/Fajitas-Pork-Belly.md) - Rich pork-belly fajitas with crisp edges
 - [Sausage Fajitas](savoury/Fajitas-Sausage.md) - Spicy sausage fajitas with peppers, onions and corn
+- [Temp Fajitas (Template)](savoury/Temp-Fajitas-Template.md) - Temporary recipe to test includes
 
 #### <img src="./icons/pasta.png" width="20" height="20" style="vertical-align: middle;" alt="Pasta icon" /> Pasta
 - [Bolognese](savoury/Pasta-Bolognese.md) - Classic pasta sauce with minced beef
@@ -55,3 +56,8 @@ Split between savoury/sweet and then by type of food and ingredients!
 ## Recipe Template
 
 Need to add a new recipe? Use the [template.md](template.md) as a starting point!
+
+## Reusable prep blocks (partials)
+
+Some recipes can be authored in `savoury/_src/` using `<!-- @include: path/to/file.md -->` to pull in shared prep steps (meat/veg/sauce).  
+Run `npm run compile-recipes` to generate the final recipe markdown into `savoury/`.

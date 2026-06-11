@@ -1,0 +1,2 @@
+- **Peppers**: slice into strips.
+

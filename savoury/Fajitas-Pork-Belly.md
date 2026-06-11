@@ -24,15 +24,16 @@ time: "2.5h (plus marinade)"
 ### Sauce/Marinade Options
 
 #### Teriyaki
-- Honey (or hot honey for a little kick)
-- Soy Sauce
-- Sesame Seeds
+- honey
+- soy Sauce
+Optional:
+- sesame Seeds
+- mirin 
+- seasame oil
 
 #### Sweet Chilli
 
 - Blue Dragon Sweet Chilli Sauce
-OR
-- M&S Mango Sweet Chilli
 
 ### Extras
 
