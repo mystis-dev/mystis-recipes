@@ -40,7 +40,7 @@ time: "30m"
    - Drizzle lightly with oil to prevent sticking.
 
 2. **Air Fry:**
-   - Air fry at 180°C for 25 minutes.
+   - Air fry at 180°C (350°F) for 25 minutes.
    - Turn and shake halfway through cooking.
 
 3. **Make the Sauce:**

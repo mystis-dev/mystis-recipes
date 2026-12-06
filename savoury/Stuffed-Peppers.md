@@ -42,7 +42,7 @@ time: "25m"
 
 4. **Bake:**
    - Place peppers on a baking sheet.
-   - Bake at 200°C for 8–10 minutes until the cheese has melted and is golden.
+   - Bake at 200°C (400°F) for 8–10 minutes until the cheese has melted and is golden.
 
 5. **Serve:**
    - Remove from oven and serve immediately while hot.

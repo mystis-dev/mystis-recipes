@@ -15,7 +15,6 @@ Split between savoury/sweet and then by type of food and ingredients!
 - [Chicken Fajitas](savoury/Fajitas-Chicken.md) - Pan-fried chicken fajitas with peppers & onions
 - [Pork-Belly Fajitas](savoury/Fajitas-Pork-Belly.md) - Rich pork-belly fajitas with crisp edges
 - [Sausage Fajitas](savoury/Fajitas-Sausage.md) - Spicy sausage fajitas with peppers, onions and corn
-- [Temp Fajitas (Template)](savoury/Temp-Fajitas-Template.md) - Temporary recipe to test includes
 
 #### <img src="./icons/pasta.png" width="20" height="20" style="vertical-align: middle;" alt="Pasta icon" /> Pasta
 - [Bolognese](savoury/Pasta-Bolognese.md) - Classic pasta sauce with minced beef
@@ -25,25 +24,26 @@ Split between savoury/sweet and then by type of food and ingredients!
 - [Bolognese](savoury/Pasta-Bolognese.md) - Classic pasta sauce with minced beef
 - [Chicken Fajitas](savoury/Fajitas-Chicken.md) - Pan-fried chicken fajitas with peppers & onions
 - [Gochujang Pork Belly](savoury/Gochujang-Pork-Belly.md) - Air-fried pork belly with spicy gochujang glaze
-- [Honey Garlic Chicken](savoury/Honey-Garlic-Chicken.md) - Crispy corn-starch-coated chicken in a sweet garlic soy glaze
+- [Honey Garlic Chicken](savoury/Honey-Garlic-Chicken.md) - Crispy cornflour-coated chicken in a sweet garlic soy glaze
 - [Pasta Carbonara](savoury/Pasta-Carbonara.md) - Creamy egg and bacon pasta
 - [Pork-Belly Fajitas](savoury/Fajitas-Pork-Belly.md) - Rich pork-belly fajitas with crisp edges
 - [Sausage Fajitas](savoury/Fajitas-Sausage.md) - Spicy sausage fajitas with peppers, onions and corn
 - [Stuffed Peppers](savoury/Stuffed-Peppers.md) - Bell peppers stuffed with rice and chicken
 - [Tortilla Pizza](savoury/Tortilla-Pizza.md) - Quick tortilla pizzas with pepperoni
-- [Tortilla Pizza — Stuffed Crust](savoury/Tortilla-Pizza-Stuffed-Crust.md) - Quick Tortilla pizzas with sausage/cheese stuffed crust
+- [Tortilla Pizza — Stuffed Crust](savoury/Tortilla-Pizza-Stuffed-Crust.md) - Quick tortilla pizzas with sausage/cheese stuffed crust
 
 #### <img src="./icons/osrs-cabbage.png" width="20" height="20" style="vertical-align: middle;" alt="Veg icon" /> Veg
 - [Stuffed Peppers](savoury/Stuffed-Peppers.md) - Bell peppers stuffed with rice and chicken
 
 #### <img src="./icons/osrs-pizza.png" width="20" height="20" style="vertical-align: middle;" alt="Pizza icon" /> Pizza
 - [Tortilla Pizza](savoury/Tortilla-Pizza.md) - Quick tortilla pizzas with pepperoni
-- [Tortilla Pizza — Stuffed Crust](savoury/Tortilla-Pizza-Stuffed-Crust.md) - Quick Tortilla pizzas with sausage/cheese stuffed crust
+- [Tortilla Pizza — Stuffed Crust](savoury/Tortilla-Pizza-Stuffed-Crust.md) - Quick tortilla pizzas with sausage/cheese stuffed crust
 
 ### Sweet
 
 #### <img src="./icons/cookie.png" width="20" height="20" style="vertical-align: middle;" alt="Cookies & Bakes icon" /> Cookies & Bakes
 - [Dom's Cookies](sweet/Doms-Cookies.md) - Chocolate chunk cookies with milk and dark chocolate
+- [Gooey Cookies](sweet/Gooey-Cookies.md) - Massive thick cookies with crispy edges and gooey centres
 
 #### <img src="./icons/pancakes.svg" width="20" height="20" style="vertical-align: middle;" alt="Pancakes icon" /> Pancakes
 - [Pancakes](sweet/Pancakes.md) - Nice and easy pancakes recipe
@@ -56,8 +56,3 @@ Split between savoury/sweet and then by type of food and ingredients!
 ## Recipe Template
 
 Need to add a new recipe? Use the [template.md](template.md) as a starting point!
-
-## Reusable prep blocks (partials)
-
-Some recipes can be authored in `savoury/_src/` using `<!-- @include: path/to/file.md -->` to pull in shared prep steps (meat/veg/sauce).  
-Run `npm run compile-recipes` to generate the final recipe markdown into `savoury/`.

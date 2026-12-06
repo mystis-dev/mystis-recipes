@@ -1,9 +1,9 @@
 ---
 title: "Sea Salt Nutella Fudge"
-category: sweet
-tags: [fudge, treats]
+category: "sweet"
+tags: ["fudge","treats"]
 description: "Rich fudge with Nutella and sea salt topping"
-serves: "16"
+serves: 16
 time: "4h"
 ---
 
@@ -15,8 +15,8 @@ time: "4h"
 
 - 1 x 397g can sweetened condensed milk
 - 1 tsp vanilla extract
-- 1 cup (200g) bittersweet (dark) chocolate chips
-- 1 cup (250g) Nutella
+- 200g (1 cup) bittersweet (dark) chocolate chips
+- 250g (1 cup) Nutella
 - 45ml butter (3 tbsp), salted or unsalted (your choice)
 
 ### Topping

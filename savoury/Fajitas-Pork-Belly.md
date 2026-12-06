@@ -13,88 +13,87 @@ time: "2.5h (plus marinade)"
 
 ### Meat
 
-- 300g Sliced Pork Belly
+- 300g sliced pork belly
 
 ### Vegetables
 
-- 1-2 Red Peppers
-- 1-3 Shallots
-- 1 Packet Baby Corn
+- 1–2 red peppers
+- 1–3 shallots
+- 1 packet baby corn
 
 ### Sauce/Marinade Options
 
 #### Teriyaki
-- honey
-- soy Sauce
-Optional:
-- sesame Seeds
-- mirin 
-- seasame oil
+
+- Honey
+- Soy sauce
+
+#### Teriyaki (optional extras)
+
+- Sesame seeds
+- Mirin
+- Sesame oil
 
 #### Sweet Chilli
 
-- Blue Dragon Sweet Chilli Sauce
+- Blue Dragon sweet chilli sauce
 
 ### Extras
 
-- 15ml Olive Oil (1 tablespoon)
-- Grated Cheese for Topping
-- Small or Large Tortilla Wraps
+- 15ml olive oil (1 tablespoon)
+- Grated cheese for topping
+- Small or large tortilla wraps
 
 ## Method Part 1 - Day before cooking
 
-1. **Marinade**
-   
-   A. **For Teriyaki - Make the Marinade**
-   - 16-24 hrs before you want to eat you need to prepare
-   - Mix together the Honey and soy sauce 
-   - Quantity is subjective to amount of pork belly
+1. **Make the Marinade:**
+   - Do this 16–24 hours before you want to eat.
+   - **Teriyaki:** mix together the honey and soy sauce. The quantity depends on how much pork belly you have.
+   - **Sweet chilli:** just get the bottle out.
 
-   B. **For Sweet Chilli - Get the bottle out**
+2. **Add the Marinade to the Pork Belly:**
+   - Put the pork belly in a bowl (preferably glass).
+   - Pour the sauce over the top until mostly covered.
+   - Using a fork, stab holes into both sides of the pork belly so the sauce penetrates the meat.
 
-2. **Adding the marinade to the Pork Belly**
-   - Add the Pork belly to a bowl (Preferably glass)
-   - Pour the sauce over the top until mostly covered
-   - Using a fork, stab holes into both sides of the pork belly to make sure the sauce penetrates the meat
-
-3. **Marinate the Pork Belly**
-   - Cover the pork belly with Aluminium Foil
-   - Put the pork belly bowl inot the fridge for ~20 hours  
+3. **Marinate the Pork Belly:**
+   - Cover the bowl with aluminium foil.
+   - Put it in the fridge for ~20 hours.
 
 ## Method Part 2 - Cooking day
 
-1. **Cook the PorkBelly:**
-   - Preheat the Oven to 160°C
-   - Remove the aluminimum foil and put the pork belly in the oven
-   - Cook for 2 - 2.5 hours
+1. **Cook the Pork Belly:**
+   - Preheat the oven to 160°C (320°F).
+   - Remove the aluminium foil and put the pork belly in the oven.
+   - Cook for 2–2.5 hours.
 
-#### **After 1.5 - 2 hours (You need about 30 minutes of oven time left now, depending on total time)** 
+#### **After 1.5–2 hours (you need about 30 minutes of oven time left, depending on total time)**
 
 2. **Prep the Ingredients:**
    - Slice peppers and onions into strips.
    - Prepare baby corn (slice lengthways if whole).
 
-3. **Heating the Pan:**
+3. **Heat the Pan:**
    - Heat your stainless steel pan over medium heat until the oil shimmers slightly.
    - Use the water test: a drop should sizzle.
    - Alternatively, place the end of a wooden spoon in the oil; bubbles should form.
 
 4. **Add Baby Corn:**
-   - Add baby corn to the pan stir together.
+   - Add baby corn to the pan and stir.
    - Cook until browned and tender.
 
 5. **Add Peppers and Onions:**
    - Add peppers and stir until browned and tender.
-   - Add onions and stir. Cook 2 minutes.
+   - Add onions and stir. Cook for 2 minutes.
 
-6. **Pork Belly:**
-   - Get Pork Belly out of the oven and leave to rest for a minute.
-   - Slice into small chunks and add to the pan of vegtables
-   - Fry for a moment to incorporate the meat with the Veg
+6. **Add the Pork Belly:**
+   - Take the pork belly out of the oven and leave to rest for a minute.
+   - Slice into small chunks and add to the pan of vegetables.
+   - Fry for a moment to combine the meat with the veg.
 
 7. **Finish with Sauce:**
-   - Add the marinate sauce from the oven bowl and stir to coat everything.
-   - Cook until sauce has reduced and turned sticky.
+   - Add the marinade from the oven bowl and stir to coat everything.
+   - Cook until the sauce has reduced and turned sticky.
 
 8. **Serve:**
    - Warm the tortillas.
@@ -107,4 +106,4 @@ Optional:
 - Baby corn goes in first as it needs the most time.
 - Peppers should soften but still have bite.
 - Onions go in last to stay sweet, not mushy.
-- **Never add salt directly to a cold stainless steel pan; always season once food is in the pan to avoid pitting**
+- **Never add salt directly to a cold stainless steel pan; always season once food is in the pan to avoid pitting.**

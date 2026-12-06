@@ -2,7 +2,7 @@
 title: "Honey Garlic Chicken"
 category: "savoury"
 tags: ["chicken", "honey", "garlic", "asian-inspired", "fry"]
-description: "Crispy corn-starch-coated chicken in a sweet garlic soy glaze"
+description: "Crispy cornflour-coated chicken in a sweet garlic soy glaze"
 serves: 2
 time: "30m"
 ---
@@ -18,20 +18,20 @@ time: "30m"
 - 3 tbsp honey
 - 2 tbsp soy sauce
 - 1 tbsp mirin
-- 4 cloves garlic, minced or finely chopped OR ½ - 1 tsp garlic salt
+- 4 cloves garlic, minced or finely chopped OR ½–1 tsp garlic salt
 - ½ tsp chilli flakes (use your preferred brand or type)
 - Splash of water (helps stop the sauce burning later)
 
 ### Chicken & coating
 
-- 2 chicken thighs, cut into ~1 in chunks
+- 2 chicken thighs, cut into ~2.5cm (1 in) chunks
 - Salt and pepper
 - 1 tbsp oil (to toss with the chicken before coating)
-- 2–3 tbsp corn starch
+- 2–3 tbsp cornflour
 
 ### Extras
 
-- Neutral oil for shallow frying (~½ inch depth in the pan)
+- Neutral oil for shallow frying (~1cm (½ in) depth in the pan)
 - 1 tbsp butter (for the pan when finishing the sauce)
 - 2 bell peppers
 - 1 packet baby corn
@@ -42,17 +42,17 @@ time: "30m"
 
 1. **Sauce:**
    - **Combine** honey, soy sauce, mirin, garlic, chilli flakes, and water in a bowl.
-      - **Note** if using garlic salt, reduce the soy sauce slightly to avoid over-salting
+      - **Note** if using garlic salt, reduce the soy sauce slightly to avoid over-salting.
    - **Mix** until smooth and set aside.
 
 2. **Chicken:**
    - **Cut** the thighs into chunks.
    - **Toss** with salt, pepper, and the 1 tbsp oil.
-   - **Coat** evenly in corn starch until fully covered.
-   - **Wait** for 10-15 minutes before adding to pan of oil 
+   - **Coat** evenly in cornflour until fully covered.
+   - **Wait** for 10–15 minutes before adding to the pan of oil.
 
 3. **Fry:**
-   - **Heat** about ½ inch of oil in a pan over medium–medium-high heat.
+   - **Heat** about 1cm (½ in) of oil in a pan over medium–medium-high heat.
    - **Fry** the chicken in batches until golden and cooked through.
    - **Drain** the chicken on a wire rack as each batch finishes.
 

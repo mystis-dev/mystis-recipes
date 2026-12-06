@@ -19,12 +19,12 @@ time: "20m"
 
 - 2 large eggs
 - 50g grated Parmesan cheese
-- 120ml single cream
+- 120ml (1/2 cup) single cream
 
 ### Vegetables & Meat
 
-- 1 sweet pointed red peppers (bell peppers also work
-- 1-2 shallots OR 1/2 small onion, diced small
+- 1 sweet pointed red pepper, diced small (bell peppers also work)
+- 1–2 shallots OR 1/2 small onion, diced small
 - 50g diced pancetta (bacon or lardons also work but pancetta tastes the best)
 - 75g peas (optional, for added vegetables)
 - 2 cloves garlic, minced (optional)
@@ -45,18 +45,18 @@ time: "20m"
    - In a mixing bowl, whisk together the eggs, single cream, and grated Parmesan cheese until smooth.
    - Set aside.
 
-3. **Cook the Bacon:**
-   - In a large skillet, heat the olive oil over medium heat.
+3. **Cook the Pancetta:**
+   - In a large pan, heat the olive oil over medium heat.
    - Add the diced pancetta/bacon/lardons and cook until crispy.
-   - Remove from the skillet and set aside.
+   - Remove from the pan and set aside.
 
 4. **Sauté Vegetables:**
-   - In the same skillet, add minced garlic and sauté for about 1 minute until fragrant.
-   - Add peas (if using) and onion, cooking until the onion is browned and peas are tender.
+   - In the same pan, add minced garlic and sauté for about 1 minute until fragrant.
+   - Add the pepper, onion and peas (if using), cooking until the onion is browned and the pepper and peas are tender.
 
 5. **Combine Everything:**
    - Reduce the heat to low.
-   - Add the cooked spaghetti to the skillet with the vegetables and bacon.
+   - Add the cooked pasta to the pan with the vegetables and bacon.
    - Mix well.
    - Pour the egg mixture over the pasta, stirring quickly to coat the pasta without scrambling the eggs.
    - Add reserved pasta water a little at a time until you achieve a creamy consistency.

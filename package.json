@@ -7,7 +7,6 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "index": "npx ts-node --transpile-only scripts/generate-readme.ts",
     "generate-readme": "npx ts-node --transpile-only scripts/generate-readme.ts",
-    "compile-recipes": "npx ts-node --transpile-only scripts/compile-recipes.ts",
     "prepare": "husky install"
   },
   "devDependencies": {

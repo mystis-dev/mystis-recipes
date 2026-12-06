@@ -21,17 +21,16 @@ time: "20m"
 - 3 onions, sliced into strips
 - 2 packets baby corn
 
-### Extras:
+### Extras
 
 - 15ml olive oil (1 tablespoon)
 - Cheese for topping
 - Flour tortillas for serving
-- Optional: sesame seeds for garnish
 
 ### Sauce
 
-- 60ml soy sauce
-- 60ml honey
+- 60ml (1/4 cup) soy sauce
+- 60ml (1/4 cup) honey
 - Optional: 1 teaspoon toasted sesame oil
 - Optional: sesame seeds for garnish
 
@@ -41,7 +40,7 @@ Mix soy sauce and honey in a small bowl (1:1 ratio). If using, stir in sesame oi
 
 1. **Prep the Ingredients:**
    - Slice sausages into rounds about 10–15mm thick.
-   - Slice peppers and onions into chunks.
+   - Slice peppers and onions into strips.
    - Prepare baby corn (slice lengthways if whole and then cut into reasonably sized chunks).
 
 2. **Heat the Pan:**

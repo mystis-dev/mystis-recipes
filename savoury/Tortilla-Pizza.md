@@ -30,7 +30,7 @@ time: "10m"
 ## Method
 
 1. **Preheat the Oven:**
-   - Heat the oven to 200°C (fan mode).
+   - Heat the oven to 200°C (400°F), fan.
 
 2. **Make the Sauce:**
    - Mix passata, crushed garlic, olive oil, and dried herbs in a bowl.
@@ -55,5 +55,5 @@ time: "10m"
 ## Tips
 
 - Don't skip the 1cm border — it helps the edges crisp up nicely.
-- If you prefer less spice, use fewer jalapeños or omit them entirely.
+- Add a pinch of chilli flakes to the sauce if you want some heat.
 - For extra flavour, brush the tortilla edges with a bit of garlic oil before baking.
