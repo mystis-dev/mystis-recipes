@@ -22,8 +22,11 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Install dependencies
+        run: npm ci
+
       - name: Run README generator (TypeScript)
-        run: npx ts-node --transpile-only ./scripts/generate-readme.ts
+        run: npm run generate-readme
 
       - name: Commit & push
         env:
