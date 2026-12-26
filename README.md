@@ -43,6 +43,7 @@ Split between savoury/sweet and then by type of food and ingredients!
 
 #### <img src="./icons/cookie.png" width="20" height="20" style="vertical-align: middle;" alt="Cookies & Bakes icon" /> Cookies & Bakes
 - [Dom's Cookies](sweet/Doms-Cookies.md) - Chocolate chunk cookies with milk and dark chocolate
+- [Gooey Chunk Cookies](sweet/Gooey-Chunk-Cookies.md) - Thick, dense, super gooey cookies with milk and dark chocolate chunks
 - [Gooey Cookies](sweet/Gooey-Cookies.md) - Massive thick cookies with crispy edges and gooey centres
 
 #### <img src="./icons/pancakes.svg" width="20" height="20" style="vertical-align: middle;" alt="Pancakes icon" /> Pancakes
